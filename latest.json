@@ -1,19 +1,19 @@
 {
-  "version": "0.8.6",
-  "notes": "Flight Data Hub v0.8.6: Добавлена возможность редактирования номера рейса и маршрута во всех частях PNL, поддержка кодов авиакомпаний с цифрами (3F и др.), парсинг багажа CHKD, мест HK, паспортов DOCS и очистка пробелов AVAIL.",
-  "pub_date": "2026-11-02T15:43:46.199Z",
+  "version": "0.8.7",
+  "notes": "Flight Data Hub v0.8.7: В PNL Converter добавлены шаблоны конвертации («Шаблон Z9 / IATA DCS» для преобразования выгрузок GO7 в стандарт IATA RP 1708 с привязкой младенцев INFT, детей CHLD, локаторов .L/ и мест .R/RQST, а также «Общий шаблон»).",
+  "pub_date": "2026-11-18T22:55:59.135Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOWpZa3FwbzJBL01zUjF5UmhOT2hBUXVxMUwzb2ppYWcxNjlSWUxwTjJkMlBKMzRjdGpHdU5EeXd0M0dLSGRUVGUxbkVNWjF4ZWdybjMyQyt0cTlUbXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNjM0MjI2CWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC42X3g2NC1zZXR1cC5leGUKYWFVSTU2Q0JBUDdsa0grOU1tR2xZbDVTOGFJY20xK0VuNjZ4TXN3dnNGV3FpdHZDRmNuMGxwa3VhSzJhZ21ldkgySWtrSFNBNnhNMmNHZ3hwT1Y3QUE9PQo=",
-      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOWxwOHRKTGhGL1BITHk0Q0IyK0x6SjliUE9iemRkaERtazVOR0VCU2RUVER1djFGbWtkK1MwS0FjM3djbFEzRUc4bnlKMVRuSmZtYllOSElMY2xub3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDQyNTU5CWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC43X3g2NC1zZXR1cC5leGUKb1laaVdIZXlPVnJ5dzB6ZXBoOE8vekdXSzlDZUg4UzZ6bnllODREeHlKUVB5WjY5U3ZybzAvOW0vWkpOdEZpK1lFWjhEOU9UNlE3TWxNaDBDckpJQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.7_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOWpZa3FwbzJBL01zUjF5UmhOT2hBUXVxMUwzb2ppYWcxNjlSWUxwTjJkMlBKMzRjdGpHdU5EeXd0M0dLSGRUVGUxbkVNWjF4ZWdybjMyQyt0cTlUbXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNjM0MjI2CWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC42X3g2NC1zZXR1cC5leGUKYWFVSTU2Q0JBUDdsa0grOU1tR2xZbDVTOGFJY20xK0VuNjZ4TXN3dnNGV3FpdHZDRmNuMGxwa3VhSzJhZ21ldkgySWtrSFNBNnhNMmNHZ3hwT1Y3QUE9PQo=",
-      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOWxwOHRKTGhGL1BITHk0Q0IyK0x6SjliUE9iemRkaERtazVOR0VCU2RUVER1djFGbWtkK1MwS0FjM3djbFEzRUc4bnlKMVRuSmZtYllOSElMY2xub3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDQyNTU5CWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC43X3g2NC1zZXR1cC5leGUKb1laaVdIZXlPVnJ5dzB6ZXBoOE8vekdXSzlDZUg4UzZ6bnllODREeHlKUVB5WjY5U3ZybzAvOW0vWkpOdEZpK1lFWjhEOU9UNlE3TWxNaDBDckpJQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.7_x64-setup.exe"
     },
     "x86_64-pc-windows-msvc": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOWpZa3FwbzJBL01zUjF5UmhOT2hBUXVxMUwzb2ppYWcxNjlSWUxwTjJkMlBKMzRjdGpHdU5EeXd0M0dLSGRUVGUxbkVNWjF4ZWdybjMyQyt0cTlUbXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNjM0MjI2CWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC42X3g2NC1zZXR1cC5leGUKYWFVSTU2Q0JBUDdsa0grOU1tR2xZbDVTOGFJY20xK0VuNjZ4TXN3dnNGV3FpdHZDRmNuMGxwa3VhSzJhZ21ldkgySWtrSFNBNnhNMmNHZ3hwT1Y3QUE9PQo=",
-      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOWxwOHRKTGhGL1BITHk0Q0IyK0x6SjliUE9iemRkaERtazVOR0VCU2RUVER1djFGbWtkK1MwS0FjM3djbFEzRUc4bnlKMVRuSmZtYllOSElMY2xub3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDQyNTU5CWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC43X3g2NC1zZXR1cC5leGUKb1laaVdIZXlPVnJ5dzB6ZXBoOE8vekdXSzlDZUg4UzZ6bnllODREeHlKUVB5WjY5U3ZybzAvOW0vWkpOdEZpK1lFWjhEOU9UNlE3TWxNaDBDckpJQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.7_x64-setup.exe"
     }
   }
 }
