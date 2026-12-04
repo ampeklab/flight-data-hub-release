@@ -1,19 +1,19 @@
 {
-  "version": "0.8.14",
-  "notes": "Flight Data Hub v0.8.14: Убрана колонка с номерами перед именем пассажира в английском табличном отчёте для почты (Name | Cls | Seat | Bag | Web | SSR).",
-  "pub_date": "2026-12-01T22:07:23.232Z",
+  "version": "0.8.15",
+  "notes": "Flight Data Hub v0.8.15: Добавлено разбиение длинных PNL/ADL на части (PART1..ENDPART1, PART2..ENDPNL) по лимиту пассажиров для Altea и IATA с переключением частей и раздельной отправкой.",
+  "pub_date": "2026-12-04T07:33:52.786Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOWczb3ZLdzcvY2NCMGpPWDVTRDNKSEFlS0VVeTUvQzY2SjB4eWExdmh4a2duTlJ3M1lrVDczTzVLZXV2dlBKTFRRV2pCMDNTb2dLRTVHRTJjS09vSXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYyODQzCWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC4xNF94NjQtc2V0dXAuZXhlCmVNV1A1bCt0bjZwc0hkUmdrdm9oUHpmMzRkbjJsU2ZHa0tRQnN2cWdaVU1KSlAyeFBsWnhMUUlDaWE0dURvUUNJOFlvOEZmenNENGtHMjlOSXVzNUFnPT0K",
-      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOXFDbTdZRGptWEIzWnRoMDJkbllsd1cya2ZWMWN4dnNMcnA3eXNqUzJPdTBJaURDRmx3WE9MVUE1OFE3cWpXWlFSMTdPbkxiRU1XVHhIeGw5c3Y2bndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY5NjMyCWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC4xNV94NjQtc2V0dXAuZXhlCjd3UHJHaEhaOE5VSjZsN0ZxblVQRkV2U0ZqV1Q3R2dpbmlHTTRiaVhDUWQyNFp4UmNSZjJ6TkYvZVNIeEtwaktXNm1yWDh0Y2RHOVYxMkhncC9CM0NBPT0K",
+      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.15_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOWczb3ZLdzcvY2NCMGpPWDVTRDNKSEFlS0VVeTUvQzY2SjB4eWExdmh4a2duTlJ3M1lrVDczTzVLZXV2dlBKTFRRV2pCMDNTb2dLRTVHRTJjS09vSXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYyODQzCWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC4xNF94NjQtc2V0dXAuZXhlCmVNV1A1bCt0bjZwc0hkUmdrdm9oUHpmMzRkbjJsU2ZHa0tRQnN2cWdaVU1KSlAyeFBsWnhMUUlDaWE0dURvUUNJOFlvOEZmenNENGtHMjlOSXVzNUFnPT0K",
-      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOXFDbTdZRGptWEIzWnRoMDJkbllsd1cya2ZWMWN4dnNMcnA3eXNqUzJPdTBJaURDRmx3WE9MVUE1OFE3cWpXWlFSMTdPbkxiRU1XVHhIeGw5c3Y2bndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY5NjMyCWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC4xNV94NjQtc2V0dXAuZXhlCjd3UHJHaEhaOE5VSjZsN0ZxblVQRkV2U0ZqV1Q3R2dpbmlHTTRiaVhDUWQyNFp4UmNSZjJ6TkYvZVNIeEtwaktXNm1yWDh0Y2RHOVYxMkhncC9CM0NBPT0K",
+      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.15_x64-setup.exe"
     },
     "x86_64-pc-windows-msvc": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOWczb3ZLdzcvY2NCMGpPWDVTRDNKSEFlS0VVeTUvQzY2SjB4eWExdmh4a2duTlJ3M1lrVDczTzVLZXV2dlBKTFRRV2pCMDNTb2dLRTVHRTJjS09vSXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYyODQzCWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC4xNF94NjQtc2V0dXAuZXhlCmVNV1A1bCt0bjZwc0hkUmdrdm9oUHpmMzRkbjJsU2ZHa0tRQnN2cWdaVU1KSlAyeFBsWnhMUUlDaWE0dURvUUNJOFlvOEZmenNENGtHMjlOSXVzNUFnPT0K",
-      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc2V2MjFEVXRyOXFDbTdZRGptWEIzWnRoMDJkbllsd1cya2ZWMWN4dnNMcnA3eXNqUzJPdTBJaURDRmx3WE9MVUE1OFE3cWpXWlFSMTdPbkxiRU1XVHhIeGw5c3Y2bndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY5NjMyCWZpbGU6RmxpZ2h0IERhdGEgSHViXzAuOC4xNV94NjQtc2V0dXAuZXhlCjd3UHJHaEhaOE5VSjZsN0ZxblVQRkV2U0ZqV1Q3R2dpbmlHTTRiaVhDUWQyNFp4UmNSZjJ6TkYvZVNIeEtwaktXNm1yWDh0Y2RHOVYxMkhncC9CM0NBPT0K",
+      "url": "https://raw.githubusercontent.com/ampeklab/flight-data-hub-release/main/Flight%20Data%20Hub_0.8.15_x64-setup.exe"
     }
   }
 }
